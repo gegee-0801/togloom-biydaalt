@@ -1,1 +1,35 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LogoMergen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
 
+<body onload="startLevel()">
+
+    <h1>LOGO MERGEN</h1>
+
+    <h2 id="level"></h2>
+    
+    <p id="rule"></p>
+
+    <h2 id="timer">60 сек</h2>
+
+    <div id="logos"></div>
+
+    <button id="check" onclick="shalgah()">Шалгах</button>
+
+    <button id="next" onclick="nextLevel()">Next Level →</button>
+
+    <h3 id="result"></h3>
+
+    <button id="restart" onclick="restartGame()">
+        Эхнээс эхлэх ↻
+    </button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
