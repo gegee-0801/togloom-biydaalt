@@ -12,7 +12,7 @@
     <h1>LOGO MERGEN</h1>
 
     <h2 id="level"></h2>
-    
+
     <p id="rule"></p>
 
     <h2 id="timer">60 сек</h2>
@@ -28,6 +28,16 @@
     <button id="restart" onclick="restartGame()">
         Эхнээс эхлэх ↻
     </button>
+
+    <!-- Ялалт, хожигдлын дэлгэц -->
+    <div id="ending">
+        <div id="endBox">
+            <div id="endEmoji"></div>
+            <h2 id="endText"></h2>
+            <p id="endSub"></p>
+            <button onclick="closeEnding()">Дахин тоглох ↻</button>
+        </div>
+    </div>
 
     <script src="script.js"></script>
 
