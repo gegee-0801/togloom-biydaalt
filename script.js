@@ -45,6 +45,7 @@ let timer;
 let passCount;
 
 
+
 // Үе шатны мэдээлэл
 
 const levels = {
