@@ -1,28 +1,34 @@
 // EASY - 40 лого
-const easy = ["adidas", "afterEffect", "amazon", "android", "apple",
-    "appleMusic", "bts", "chat gbt", "chrome", "claude",
-    "css", "disnep", "excel", "facebook", "github",
-    "goldenState", "google", "html", "Illustrator", "js",
+const easy = [
+    "adidas", "After Effects", "amazon", "android", "apple",
+    "appleMusic", "bts", "chatGPT", "chrome", "claude",
+    "css", "disney", "excel", "facebook", "github",
+    "Golden State", "google", "html", "Illustrator", "JavaScript",
     "kfc", "mandakh", "messenger", "meta", "nba",
     "nike", "pepsi", "photoshop", "pinterest", "playstation",
     "playStore", "powerPoint", "safari", "snapChat", "telegram",
-    "threads", "tik tok", "viber", "windows", "youtube"];
+    "threads", "tiktok", "viber", "windows", "youtube"
+];
 
 // MEDIUM - 35 лого
-const medium = ["alienware", "audi", "baskinRobins", "beats", "champoin",
+const medium = [
+    "alienware", "audi", "baskinRobbins", "beats", "champion",
     "chanel", "converse", "domino", "fendi", "gobi",
     "gucci", "lacoste", "lakers", "lexus", "lg",
-    "louisVuitton", "mcDonald's", "mega", "mercedesBenz",
-    "mitsubishi", "monster", "newBalance", "olympic", "puma",
-    "redbull", "reebok", "rolex", "shell", "spotify", "starbucks",
-    "tacoBell", "tesla", "underArmour", "unity", "versage"];
+    "louisVuitton", "mcDonald's", "mega", "mercedesBenz", "mitsubishi",
+    "monster", "newBalance", "olympic", "puma", "redbull",
+    "reebok", "rolex", "shell", "spotify", "starbucks",
+    "tacoBell", "tesla", "underArmour", "unity", "versace"
+];
 
 // HARD - 25 лого
-const hard = ["autoCAD", "blender", "bootstrap", "canva", "carsair",
+const hard = [
+    "autoCAD", "blender", "bootstrap", "canva", "corsair",
     "eMongolia", "haanBank", "hyperX", "Indesign", "java",
-    "kappa", "loewe", "motarola", "omega", "oneDrive",
-    "phyton", "PremierePro", "qantas", "swarovski", "swift",
-    "teams", "turboVpn", "ubCard", "vsCode", "wwf"];
+    "kappa", "loewe", "motorola", "omega", "oneDrive",
+    "PremierePro", "python", "qantas", "swarovski", "swift",
+    "teams", "turboVpn", "ubCard", "vsCode", "wwf"
+];
 
 // Тогтмол утгууд
 const maxTime = 60;
