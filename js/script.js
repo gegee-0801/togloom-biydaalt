@@ -161,7 +161,7 @@ function shalgah() {
 
         let answer = document.getElementById("answer" + i);
         let correctText = document.getElementById("correct" + i);
-        let rightAnswer = correctNames[songolt[i]] || songolt[i];
+        let rightAnswer = songolt[i];
 
         // Зөв хариулсан бол
         if (normalize(answer.value) == normalize(rightAnswer) ||
