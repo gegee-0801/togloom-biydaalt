@@ -28,49 +28,35 @@ const hard = [
     "kappa", "loewe", "motorola", "omega", "oneDrive",
     "PremierePro", "python", "qantas", "swarovski", "swift",
     "teams", "turboVpn", "ubCard", "vsCode", "wwf"
-];
+]; 
 
 // Тогтмол утгууд
-const maxTime = 60;
-const logoCount = 5;
+const maxTime = 60; // нэг үеийн хугацаа
+const logoCount = 5; //нэг үед гарах логоны тоо
 
 // Хувьсагчид
 let level = 1;
-let songolt = [];
-let time = maxTime;
-let timer;
-let passCount;
+let songolt = []; // сонгогдсон 5 логогоо оруулна
+let time = maxTime; // үлдсэн хугацаа
+let timer; // хугацаа тоолно, 
+           // Одоохондоо хугацаа тоолж эхлээгүй учраас анхны утга өгөөгүй.
+let passCount; // үе давахад шаардлагатай зөв хариултын тоо
 let totalCorrect = 0;   // Бүх үеийн нийт зөв хариулт
 let endDelay;           // Төгсгөлийн дэлгэц гаргах хүлээлт
 let endTimer;           // Текст бичигдэх хугацаа
 
 // Үе шатны мэдээлэл
-const levels = {
-    1: "EASY",
-    2: "MEDIUM",
+const levels = { //массив биш, Object буюу объект
+    1: "EASY", //Object нь түлхүүр (key), утга (value) гэсэн бүтэцтэй 
+    2: "MEDIUM", // for...in давталтыг ашиглахын тулд үүсгэсэн
     3: "HARD"
-};
-
-// Файлын нэрээс ялгаатай зөв хариултууд
-const correctNames = {
-    "chat gbt": "ChatGPT",
-    "disnep": "Disney",
-    "phyton": "Python",
-    "champoin": "Champion",
-    "versage": "Versace",
-    "carsair": "Corsair",
-    "motarola": "Motorola",
-    "baskinRobins": "Baskin Robbins",
-    "afterEffect": "After Effects",
-    "js": "JavaScript",
-    "goldenState": "Golden State",
-    "tik tok": "TikTok"
 };
 
 // Том жижиг үсэг, хоосон зайг зохицуулах
 function normalize(text) {
     return text.toLowerCase().replace(/[\s'-]/g, "");
-}
+} //normalize() нь хэрэглэгчийн оруулсан хариултыг жижиг үсэгт шилжүүлж, хоосон зай, хашилт,
+  // зураасыг арилган зөв хариулттай харьцуулахад бэлтгэдэг функц юм.
 
 // ҮЕ ЭХЛҮҮЛЭХ FUNCTION
 function startLevel() {
@@ -115,9 +101,9 @@ function startLevel() {
     songolt = [];
     document.getElementById("logos").innerHTML = "";
     document.getElementById("result").innerHTML = "";
-    document.getElementById("next").style.display = "none";
-    document.getElementById("restart").style.display = "none";
-    document.getElementById("check").disabled = false;
+    document.getElementById("next").style.display = "none"; //Next Level товчийг нууна
+    document.getElementById("restart").style.display = "none"; //Эхнээс эхлэх товчийг нууна
+    document.getElementById("check").disabled = false;//Шалгах товчийг дахин ажилладаг болгоно
 
     // WHILE ашиглан давхардахгүй 5 лого сонгох
     while (songolt.length < logoCount) {
@@ -125,7 +111,7 @@ function startLevel() {
         if (songolt.indexOf(logos[r]) == -1) {
             songolt.push(logos[r]);
         }
-    }
+    }//5 лого гарах хүртэл давтан, -1 массивт давтагдаагүй бол нэмнэ
 
     // FOR...OF ашиглан зураг, input үүсгэх
     let i = 0;
@@ -133,8 +119,8 @@ function startLevel() {
     for (let logo of songolt) {
 
         document.getElementById("logos").innerHTML +=
-            '<div class="logo">' +
-            '<img src="images/' + folder + '/' + logo + '.png">' +
+            '<div class="logo">' + 
+            '<img src="images/' + folder + '/' + logo + '.png">' + 
             '<input type="text" id="answer' + i + '"' +
             ' placeholder="Нэр бичих"' +
             ' oninput="changeAnswer(this)"' +
